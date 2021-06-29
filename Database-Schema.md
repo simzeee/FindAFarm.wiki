@@ -15,11 +15,9 @@
 |       id      | int           | PK, not null      |
 |      name     | string        | not null          |
 |     price     | numeric       | not null          |
-|   farmerId    | string        | not null          |
 |    image      | string        | not null          |
 |    location   | string        | not null          |
 
-* ```farmerId``` references ```Farmers``` table
 
 ## Bookings
 
