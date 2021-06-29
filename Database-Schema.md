@@ -27,7 +27,7 @@
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
 |    userId     | int           | not null          |
-|     price     | numeric       | not null          |
+|  cost_of_stay | numeric       | not null          |
 |  startDay     | string        | not null          |
 |  endDay       | string        | not null          |
 |  farmId       | int           | not null          |
