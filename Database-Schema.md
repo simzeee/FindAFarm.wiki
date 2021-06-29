@@ -17,7 +17,9 @@
 |     price     | numeric       | not null          |
 |    image      | string        | not null          |
 |    location   | string        | not null          |
+|    userId     | int           | not null          |
 
+* ```userId``` references ```Users``` table
 
 ## Bookings
 
