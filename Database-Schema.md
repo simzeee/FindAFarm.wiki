@@ -14,7 +14,7 @@
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
 |      name     | string        | not null          |
-|     price     | numeric       | not null          |
+| price_per_day | numeric       | not null          |
 |    image      | string        | not null          |
 |    location   | string        | not null          |
 |    userId     | int           | not null          |
